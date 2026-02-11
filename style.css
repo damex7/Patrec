@@ -1,0 +1,630 @@
+*{
+    padding: 0;
+    margin: 0;
+    font-family: sans-serif;
+}
+
+.container-2{
+    width: 100%;
+}
+
+.login{
+    width: 100%;
+    height: 100vh;
+    display: grid;
+    grid-template-columns: 1fr 1fr;
+}
+
+.image , img{
+    height: 100vh;
+    width: 100%;
+    /* box-shadow: ; */
+}
+
+.form{
+    display: flex;
+    flex-direction: column;
+    justify-content: center;
+    align-items: center;
+}
+
+.form-content form{
+    display: flex;
+    flex-direction: column;
+    position: relative;
+    top: 20px;
+    gap: 20px;
+}
+
+form .username{
+    display: flex;
+    flex-direction: column;
+}
+
+form .password{
+    display: flex;
+    flex-direction: column;
+}
+
+form .username input{
+    width: 250px;
+    height: 30px;
+}
+
+form .password input{
+    width: 250px;
+    height: 30px;
+}
+
+form .button button{
+    width:60px;
+    height: 30px;
+    background-color: rgb(78, 217, 222);
+    color: white;
+    border: none;
+    border-radius: 20px;
+}
+
+form .button{
+    align-self: center;
+}
+
+form .forgot-password a{
+    text-decoration: none;
+    color: rgb(78, 217, 222);
+}
+
+form .forgot-password{
+    align-self: center;
+}
+
+/* HERO PAGE */
+.hero{
+    margin: 0;
+    padding: 0;
+    height: 100vh;
+    /* width: auto; */
+    background-image: url(./medic-looking-tablet-screen-healthcare-system.jpg);
+    
+    background-repeat: no-repeat;
+    background-size: cover;
+}
+
+
+header{
+    display: flex;
+    height: 50px;
+    width: 100%;
+    align-items: center;
+    justify-content: space-between;
+}
+
+header .title{
+    padding-left: 10px;
+    color: white;
+}
+.navbar{
+    width: 100%;
+    justify-content: center;
+    position: relative;
+}
+
+nav ul{
+    display: flex;
+    align-items: center;
+    justify-content: center;
+    gap: 50px;
+}
+
+nav ul li{
+    color: white;
+    list-style: none;
+}
+
+nav ul li a{
+    text-decoration: none;
+    color: white;
+}
+
+nav ul li a:hover{
+    color: rgb(9, 2, 2);
+    cursor: pointer;
+    border-bottom: 1px solid black;
+}
+
+/* .dropdown img{
+    height: 20px;
+    width: 20px;    
+    position: absolute;
+    right: 10px;
+    top: 15px;
+    display: none;
+} */
+
+.dropdown{
+    display: none;
+    position: absolute;
+    right: 10px;
+}
+
+
+header .button button{
+    border: none;
+    border-radius: 25px;
+    height: 30px;
+    width: 100px;
+    background-color: rgb(78, 217, 222);
+}
+
+.text{
+    position: absolute;
+    right: 40px;
+    top: 300px;
+    color: white;
+    display: flex;
+    flex-direction: column;
+    align-items: center;
+    gap: 10px;
+}
+
+.Getstarted-button{
+    /* display: flex; */
+    justify-self: center;
+}
+
+.Getstarted-button button{
+    height: 40px;
+    width: 100px;
+    border-radius: 20px;
+    border: 0px;
+    cursor: pointer;
+}
+
+.Getstarted-button button:hover{
+    background-color: black;
+    color: white;
+}
+
+/* services */
+.services{
+    height: auto;
+    width: auto;
+    display: grid;
+    grid-template-columns: 1fr 1fr;
+}
+
+.service-content{
+    display: flex;
+    flex-wrap: wrap;
+    gap: 20px;
+    justify-content: center;
+}
+
+.service-card{
+    display: flex;
+    flex-direction: column;
+    gap: 20px;
+    height: 250px;
+    width: 250px;
+    border: 1px solid lightgrey;
+    border-radius: 25px;
+    justify-items: center;
+    text-align: center;
+    font-size: 16px;
+    justify-content: center;
+}
+
+.our-services{
+    text-align: center;
+}
+
+.lefty img{
+    object-fit: cover;
+    height: 100vh;
+}
+
+.icon img{
+    height: 50px;
+    width: 50px;
+    padding-right: 10px;
+}
+
+.cancel{
+    position: absolute;
+    top: 5px;
+    right: 0;
+}
+
+/* About */
+.about{
+    display: flex;
+    flex-direction: column;
+    gap: 10px;
+    height: 100vh;
+    width: 100%;
+    background:linear-gradient(rgba(0, 0, 0, 0.295),rgba(0, 0, 0, 0.646)), url(./side-view-doctor-checking-documents.jpg);
+    background-repeat: no-repeat;
+    background-size: cover;
+    /* justify-items: center;
+    align-content: center; */
+    
+}
+
+.head-about{
+    display: flex;
+    color:white;
+    justify-content: center;
+}
+
+.about-info{
+    justify-self: center;
+    text-align:center;
+    font-size: 16px;
+    font-family: sans-serif;
+    color: white;
+    /* width: 700px; */
+}
+
+/* Doctors */
+.Doctors{
+    display: grid;
+    grid-template-columns: 1fr 1fr;
+    height: 100vh;
+    width: 100%;
+    background-color: white;
+    
+}
+
+.doc-header{
+    position: absolute;
+    justify-self: center;
+    color: black;
+}
+
+.lefts{
+    display: flex;
+    flex-wrap: wrap;
+    gap: 10px;
+    align-content: center;
+    /* left: 10px; */
+}
+
+.lefts .img0 img{
+   object-fit: contain;
+   border-radius: 25px; 
+}
+
+
+
+.rights{
+    display: flex;
+    flex-wrap: wrap;
+    justify-content: center;
+    align-content: center;
+    text-align: center;
+    color: black;
+    font-size: 16px;
+    font-family: sans-serif;
+}
+
+.start-button{
+    position: relative;
+    top: 25px;
+}
+
+.start-button button{
+    height: 40px;
+    width: 100px;
+    border-radius: 20px;
+    border: none;
+    background-color:rgb(78, 217, 222);
+}
+
+
+
+/* registration */
+
+.container-3{
+    display: flex;
+    flex-wrap: wrap;
+}
+
+.up{
+    display: flex;
+    justify-content: space-between;
+    width: 100%;
+    margin: auto;
+    align-items: center;
+    /* background-color: red; */
+}   
+
+.member p a{
+    text-decoration: none;
+}
+.member p a:hover{
+    color: rgb(78, 217, 222);
+    cursor: pointer;
+}
+
+.reg-title{
+    text-align: center;
+    font-family: sans-serif;
+    /* background-color: green; */
+}
+
+.reg-level{
+    display: flex;
+    justify-content: center;
+    align-items: center;
+    gap: 20px;
+    margin: 20px;
+    /* background-color: blue; */
+}
+
+.reg-level .num{
+    border: 1.3px solid black;
+    border-radius: 50%;
+    width: 30px;
+    height: 30px;
+    text-align: center;
+    align-content: center;
+}
+
+.reg-level .line{
+    border: 1px solid black;
+    width: 350px;
+}
+
+form{
+    display: flex;
+    flex-wrap: wrap;
+    justify-content: space-around;
+    /* background-color: lightpink; */
+}
+
+.reg-info{
+    display: flex;
+    flex-direction: column;
+    gap: 0;
+}
+
+.reg-info input{
+    width: 350px;
+    height: 30px;
+    border-radius: 20px;
+    border: 1px solid lightgrey;
+}
+
+form .one{
+    display: flex;
+    flex-direction: column;
+    gap: 20px;
+}
+
+form .two{
+    display: flex;
+    flex-direction: column;
+    gap: 20px;
+}
+
+select{
+    width: 100%;
+    border-radius: 20px;
+    height: 35px;
+    overflow-y: scroll;
+    padding: 5px;
+}
+
+option{
+    font-size: 16px;
+}
+
+.display55{
+    display: block;  
+}
+
+
+.role-info{
+    display: flex;
+    flex-direction: column;
+    flex-wrap: wrap;
+    gap: 20px;
+    /* background-color: blue; */
+    display: none;
+    
+}
+
+.role-info2{
+    /* background-color: red; */
+    display: flex;
+    flex-wrap: wrap;
+    gap: 20px;
+    flex-direction: column;
+    display: none;
+}
+
+.button-1{
+    display: flex;
+    justify-content: center;
+    width: 100%;
+}
+
+.button-1 button{
+    height: 40px;
+    width: 100px;
+    border-radius: 20px;
+    border: none;
+    background-color: black;
+    color: white;
+    font-size: 16px;
+}
+
+.button-1 button:hover{
+    background-color: rgb(78, 217, 222);
+    cursor: pointer;
+}
+
+
+@media screen and (max-width:500px){
+    .login{
+        display: flex;
+        flex-direction: column;
+        position: absolute;
+    }
+
+    .image{
+        height: 400px;
+        
+        
+    }
+
+    .form{
+        background-color: white;
+        border-radius: 35px;
+        border-bottom-left-radius: 0;
+        border-bottom-right-radius: 0;
+        height: 800px;
+       
+    }
+
+}
+
+@media screen and (max-width:604px){
+    .navbar{
+        /* display: block; */
+        background-color:blue;
+        top: 90px;
+        padding: 10px;
+        position: fixed;
+        width: 200px;
+        right: 0;
+        display: none;
+    }
+
+    .displays{
+        display: block;
+    }
+
+    nav ul{
+        display: flex;
+        flex-direction: column;
+        gap: 20px;
+    }
+
+    .dropdown{
+        display: block;
+    }
+
+    .dropdown img{
+        display: block;
+    }
+
+    .services{
+        display: flex;
+        flex-wrap: wrap;
+    }
+    .lefty{
+        width: 100%;
+        height: 400px;
+    }
+
+    .lefty img{
+       height: 400px;
+    }
+
+    .text{
+        display: flex;
+        flex-wrap: wrap;
+        justify-content: center;
+        left: 25px;
+        gap: 25px;
+    }
+
+    /* about */
+
+    .about-info{
+        text-align: center;
+    }
+    
+
+/* Doctors */
+.Doctors{
+    display: flex;
+    flex-wrap: wrap;
+    justify-content: center;
+}
+
+.lefts .img0 img{
+    height: 250px;
+    width: 250px;
+    object-fit: none;
+}
+
+.rights{
+    text-align: center;
+    height: 50px;
+}
+
+
+
+/* REGISTRATION */
+    .UP{
+        display: flex;
+        justify-content: space-between;
+    }
+
+    .num{
+        border: 1.3px solid black;
+        border-radius: 50%;
+        width: 100px;
+        height: 100px;
+    }
+
+    form{
+        display: flex;
+        flex-direction: column;
+        gap: 20px;
+        justify-content: center;
+        align-items: center;
+        position: relative;
+        top: 10px;
+    }
+
+    .reg-info input{
+        width: 250px;
+    }
+
+ 
+
+    .reg-level .line{
+        display: none;
+    }
+
+    .button-1{
+        position: relative;
+        bottom: 0px;
+    }
+
+    form .one{
+        gap: 10px;
+        justify-self: center;
+    }
+
+    form .two{
+        gap: 10px;
+    }
+
+    form .one label{
+        align-self: center;
+    }
+
+    form .two label{
+        align-self: center;
+    }
+
+    .member{
+        display: flex;
+        flex-wrap: wrap;
+    }
+}
+

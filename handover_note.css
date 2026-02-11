@@ -1,0 +1,26 @@
+*{
+    padding: 0;
+    margin: 0;
+}
+
+.header{
+    justify-items: center;
+}
+
+.content{
+    justify-self: center;
+    text-align: center;
+}
+
+input, .submit{
+    background-color: white;
+    border: 1px solid black;
+    border-radius: 20px;
+    padding: 10px;
+}
+
+.submit:hover{
+    background-color: black;
+    cursor: pointer;
+    color: white;
+}

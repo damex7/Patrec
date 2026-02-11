@@ -1,0 +1,117 @@
+*{
+   padding: 0;
+    margin: 0;
+    box-sizing: content-box;
+    font-family: sans-serif;
+}
+
+.container{
+    width: 100%;
+}
+
+
+
+.top{
+    display: flex;
+    justify-content: space-between;
+    flex-wrap: wrap;
+    align-items: center;
+    padding: 10px;
+}
+
+.top .top-left button{
+    border: 1px solid black;
+    padding: 10px;
+    border-radius: 5px;
+}
+
+.top .top-left button a{
+    text-decoration: none;
+    color: black;
+}
+
+.top .top-left button.left2 a:hover{
+    color: white;
+}
+
+.left2:hover{
+    background-color: black;
+    color:white;
+    cursor: pointer;
+}
+
+
+.top-row{
+    display: flex;
+    justify-content: space-between;
+    padding: 10px;
+}
+
+.top-row .search22 input{
+    width: 200px;
+    height: 30px;
+}
+
+table{
+    width: 100%;
+    text-align: center;
+    padding: 10px;
+    border-collapse: separate;
+    box-shadow: 0 2px 8px rgba(0,0,0,0.06);
+}
+
+thead tr th{
+    border-radius: 6px;
+    box-shadow: 0 1px 3px rgba(0,0,0,0.05);
+    padding: 10px 14px;
+}
+
+tbody tr{
+    border-radius: 10px;
+    box-shadow: 0 1px 3px rgba(0,0,0,0.05);
+}
+
+tbody tr td{
+    padding: 10px 14px;
+}
+
+thead tr, .top-row{
+    width: 100%;
+    border-radius: 6px;
+    box-shadow: 0 1px 8px rgba(0,0,0,0.05);
+}
+
+.table-section{
+    justify-content: center;
+    align-content: center;
+    justify-items: center;
+    display: flex;
+    /* flex-wrap: wrap; */
+    flex-direction: column;
+    gap: 30px;
+    padding: 30px;
+    /* overflow-x: scroll; */
+}
+
+tbody tr td button {
+    /* padding: 10px; */
+    width: 150px;
+    height: 30px;
+    background-color: white;
+    border: none;
+    border-radius: 10px;
+    cursor: pointer;
+    color: black;
+    border: 1px solid black;
+}
+
+tbody tr td button:hover{
+    background-color: black;
+    color: white;
+}
+
+@media screen and (max-width:500px) {
+    .table1{
+        overflow-x: scroll;
+    }
+}
