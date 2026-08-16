@@ -97,49 +97,54 @@ header{
     width: 100%;
     align-items: center;
     justify-content: space-between;
+    position: fixed;
+    box-shadow: 0px 0px 8px rgba(0, 0, 0, 0.646);
+    background-color: rgb(58, 58, 58);
+    z-index: 10000000000;
+    font-weight: 700;
 }
 
 header .title{
     padding-left: 10px;
     color: white;
 }
+
 .navbar{
-    width: 100%;
-    justify-content: center;
+    /* width: 100%; */
     position: relative;
+    /* background-color: blue; */
+    width: auto;
+    padding: 10px;
 }
 
-nav ul{
+.navbar ul{
     display: flex;
     align-items: center;
     justify-content: center;
     gap: 50px;
+    /* background-color: red; */
 }
 
-nav ul li{
+.navbar ul li{
     color: white;
     list-style: none;
 }
 
-nav ul li a{
+.navbar ul li a{
     text-decoration: none;
     color: white;
 }
 
-nav ul li a:hover{
-    color: rgb(9, 2, 2);
+.navbar ul li a:hover{
+    /* color: rgb(9, 2, 2); */
+    color: #388581;
     cursor: pointer;
-    border-bottom: 1px solid black;
+    border-bottom: 2px solid #388581;
 }
 
-/* .dropdown img{
-    height: 20px;
-    width: 20px;    
-    position: absolute;
-    right: 10px;
-    top: 15px;
-    display: none;
-} */
+.navbar ul li a .active{
+    border-bottom: 2px solid #388581;
+}
 
 .dropdown{
     display: none;
@@ -167,6 +172,15 @@ header .button button{
     gap: 10px;
 }
 
+.text h2{
+    font-weight: 700;
+    font-size: 28px;
+}
+
+.text p{
+    font-size: 18px;
+}
+
 .Getstarted-button{
     /* display: flex; */
     justify-self: center;
@@ -178,6 +192,9 @@ header .button button{
     border-radius: 20px;
     border: 0px;
     cursor: pointer;
+    box-shadow: 0px 0px 8px rgba(0, 0, 0, 0.295);
+    transition: 0.2s;
+    font-weight: 700;
 }
 
 .Getstarted-button button:hover{
@@ -189,8 +206,7 @@ header .button button{
 .services{
     height: auto;
     width: auto;
-    display: grid;
-    grid-template-columns: 1fr 1fr;
+    padding: 50px;
 }
 
 .service-content{
@@ -198,6 +214,7 @@ header .button button{
     flex-wrap: wrap;
     gap: 20px;
     justify-content: center;
+    color: white;
 }
 
 .service-card{
@@ -214,13 +231,16 @@ header .button button{
     justify-content: center;
 }
 
-.our-services{
-    text-align: center;
+.card-title{
+    font-weight: 900;
 }
 
-.lefty img{
-    object-fit: cover;
-    height: 100vh;
+.title-1{
+    padding: 10px;
+}
+
+.our-services{
+    text-align: center;
 }
 
 .icon img{
@@ -233,6 +253,18 @@ header .button button{
     position: absolute;
     top: 5px;
     right: 0;
+    display: none;
+}
+
+/* Footer */
+footer, .footer{
+    display: flex;
+    flex-wrap: wrap;
+    justify-content: center;
+    padding: 20px;
+    /* background-color: rgb(207, 207, 210); */
+    background-color: rgb(58, 58, 58);
+    color: white;
 }
 
 /* About */
@@ -240,20 +272,21 @@ header .button button{
     display: flex;
     flex-direction: column;
     gap: 10px;
-    height: 100vh;
+    padding-top: 60px;
+    padding-bottom: 60px;
     width: 100%;
     background:linear-gradient(rgba(0, 0, 0, 0.295),rgba(0, 0, 0, 0.646)), url(./side-view-doctor-checking-documents.jpg);
     background-repeat: no-repeat;
     background-size: cover;
-    /* justify-items: center;
-    align-content: center; */
-    
+    min-height: 100vh;
 }
 
 .head-about{
     display: flex;
     color:white;
     justify-content: center;
+    font-weight: 900;
+    /* margin-top: 30px; */
 }
 
 .about-info{
@@ -261,50 +294,9 @@ header .button button{
     text-align:center;
     font-size: 16px;
     font-family: sans-serif;
+    font-weight: 500;
     color: white;
-    /* width: 700px; */
-}
-
-/* Doctors */
-.Doctors{
-    display: grid;
-    grid-template-columns: 1fr 1fr;
-    height: 100vh;
-    width: 100%;
-    background-color: white;
-    
-}
-
-.doc-header{
-    position: absolute;
-    justify-self: center;
-    color: black;
-}
-
-.lefts{
-    display: flex;
-    flex-wrap: wrap;
-    gap: 10px;
-    align-content: center;
-    /* left: 10px; */
-}
-
-.lefts .img0 img{
-   object-fit: contain;
-   border-radius: 25px; 
-}
-
-
-
-.rights{
-    display: flex;
-    flex-wrap: wrap;
-    justify-content: center;
-    align-content: center;
-    text-align: center;
-    color: black;
-    font-size: 16px;
-    font-family: sans-serif;
+    /* padding: 30px; */
 }
 
 .start-button{
@@ -319,8 +311,6 @@ header .button button{
     border: none;
     background-color:rgb(78, 217, 222);
 }
-
-
 
 /* registration */
 
@@ -491,14 +481,14 @@ option{
 
 @media screen and (max-width:604px){
     .navbar{
-        /* display: block; */
-        background-color:blue;
-        top: 90px;
+        display: block;
+        /* background-color:blue; */
+        /* top: 90px; */
         padding: 10px;
         position: fixed;
         width: 200px;
         right: 0;
-        display: none;
+        /* display: none; */
     }
 
     .displays{
