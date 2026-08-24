@@ -3,7 +3,7 @@
 <head>
     <meta charset="UTF-8">
     <meta name="viewport" content="width=device-width, initial-scale=1.0">
-    <link rel="stylesheet" href="style.css">
+    <link rel="stylesheet" href="hero.css">
     <title>PATREC</title>
     <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.6.0/css/all.min.css">
 
@@ -12,24 +12,21 @@
 </head>
 <body>
     <div class="container-2">
+        <header>
+            <div class="title">PATREC</div>
+            <div class="navbar" id="navbar1">            
+                <ul>
+                    <li><a href="#home" class="active">Home</a></li>
+                    <li><a href="#about">About</a></li>
+                </ul>
+            </div>
+        </header>
+
         <div class="hero" id="home">
-            <header>
-                <div class="title">PATREC</div>
-                <div class="navbar" id="navbar1">            
-                    <ul>
-                        <li><a href="#home" class="active">Home</a></li>
-                        <!-- <li><a href="#services">Services</a></li> -->
-                        <li><a href="#about">About</a></li>
-                    </ul> 
-                    <!-- <div class="cancel" id="cancel1">
-                        <i class="fa-solid fa-xmark" style="font-size:24px; color:black; cursor:pointer;"></i>
-                    </div> -->
-                </div>
-                <!-- <div class="dropdown" id="dropdown1">
-                    <i class="fa-solid fa-bars" style="font-size:24px; color:white; cursor:pointer;"></i>
-                </div> -->
-            </header>
-            
+            <div class="leftimg">
+                <img src="./new-img1.png" alt="#">             
+            </div>
+            <div class="bgcolor"></div>
 
             <div class="text">
                 <h2>Your Health Records, Anytime, Anywhere.</h2>
@@ -116,67 +113,6 @@
 
             </div>
         </div>
-
-        <!-- <div class="services" id="services">
-            <div class="our-services">
-                <h2 class="title-1">
-                    Our Services
-                </h2>
-                <div class="service-content">
-                    <div class="service-card">
-                        <p class="card-title">Instant Access to Medical <br>Records</p>
-                        <div class="icon">
-                            <i class="fa-solid fa-file-invoice " style="font-size:50px; color:black;"></i>
-                        </div>
-                        <p class="card-info">
-                            Easily access patient histories, lab results,
-                            and prescriptions from anywhere empowering patients 
-                            and enabling faster, more accurate care.
-                        </p>
-                    </div>
-
-                    <div class="service-card">
-                        <p class="card-title">Hospital Interoperability</p>
-                        <div class="icon">
-                            <i class="fa-solid fa-hospital" style="font-size:40px; color:black;"></i>
-                            <i class="fa-solid fa-arrow-right-arrow-left" style="font-size:30px; color:black;"></i>
-                            <i class="fa-solid fa-hospital" style="font-size:40px; color:black;"></i>
-                        </div>
-                        <p class="card-info">
-                            Seamless sharing of medical data 
-                            between hospitals and clinics ensures
-                            patients receive continuous care without
-                            repeating tests or losing vital information.
-                        </p>
-                    </div>
-
-                    <div class="service-card">
-                        <p class="card-title">Smart & Simple User <br>Experience</p>
-                        <div class="icon">
-                            <i class="fa-solid fa-hand-pointer" style="font-size:40px; color:black;"></i>
-                        </div>
-                        <p class="card-info">
-                            Easily access patient histories, lab results,
-                            and prescriptions from anywhere empowering patients 
-                            and enabling faster, more accurate care.
-                        </p>
-                    </div>
-
-                    <div class="service-card">
-                        <p class="card-title">Secure & Compliant Data</p>
-                        <div class="icon">
-                            <i class="fa-solid fa-shield-halved" style="font-size:40px; color:black;"></i>
-                        </div>
-                        <p class="card-info">
-                            Easily access patient histories, lab results,
-                            and prescriptions from anywhere empowering patients 
-                            and enabling faster, more accurate care.
-                        </p>
-                    </div>
-                </div>
-
-            </div>
-        </div> -->
     </div>
 
     <footer class="footer">
@@ -185,20 +121,22 @@
         </div>
     </footer>
 
-    <script src="./script.js">
-        const sections = document.querySelectorAll("section, div[id]");
+    <script>
+        const sections = document.querySelectorAll(".hero, .about");
         const navLinks = document.querySelectorAll(".navbar ul li a");
 
-        window.addEventListener("scroll", () => {
+        function updateActiveLink() {
             let current = "";
 
             sections.forEach(section => {
-                const sectionTop = section.offsetTop - 120;
-                const sectionHeight = section.offsetHeight;
+                const sectionTop = section.offsetTop - 150;
+                const sectionBottom = sectionTop + section.offsetHeight;
 
-                if (window.scrollY >= sectionTop &&
-                    window.scrollY < sectionTop + sectionHeight) {
-                    current = section.getAttribute("id");
+                if (
+                    window.scrollY >= sectionTop &&
+                    window.scrollY < sectionBottom
+                ) {
+                    current = section.id;
                 }
             });
 
@@ -209,7 +147,10 @@
                     link.classList.add("active");
                 }
             });
-        });
+        }
+
+        window.addEventListener("scroll", updateActiveLink);
+        window.addEventListener("load", updateActiveLink);
     </script>
 </body>
 </html>
