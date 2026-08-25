@@ -143,13 +143,14 @@ header .button button{
 
 .Getstarted-button button{
     height: 40px;
-    width: 200px;
+    width: 300px;
     border-radius: 20px;
     border: 0px;
     cursor: pointer;
     box-shadow: 0px 0px 8px rgba(0, 0, 0, 0.295);
     transition: 0.2s;
     font-weight: 700;
+    transition: 0.2s;
 }
 
 .Getstarted-button button:hover{
@@ -158,15 +159,10 @@ header .button button{
 }
 
 /* services */
-.services{
-    height: auto;
-    width: auto;
-    padding: 50px;
-}
-
 .service-content{
     display: flex;
     flex-wrap: wrap;
+    padding-top: 40px;
     gap: 20px;
     justify-content: center;
     color: white;
@@ -177,13 +173,38 @@ header .button button{
     flex-direction: column;
     gap: 20px;
     height: 250px;
-    width: 250px;
+    width: 290px;
+    /* width: 23%; */
     border: 2px solid lightgrey;
     border-radius: 25px;
     justify-items: center;
     text-align: center;
     font-size: 16px;
     justify-content: center;
+    padding: 2px;
+    box-shadow: 0px 0px 8px rgba(0, 0, 0, 1.5);
+    cursor: pointer;
+    transition: 0.2s;
+}
+
+.service-card:hover{
+    box-shadow: 10px 10px 54px rgba(70, 62, 221, 0.1);
+}
+
+.service-card:nth-child(1) {
+    background-color: #47678d;
+}
+
+.service-card:nth-child(2) {
+    background-color: #291c0e;
+}
+
+.service-card:nth-child(3) {
+    background-color: #1a3d63;
+}
+
+.service-card:nth-child(4) {
+    background-color: #253745;  
 }
 
 .card-title{
@@ -228,11 +249,10 @@ footer, .footer{
 .about{
     display: flex;
     flex-direction: column;
-    gap: 10px;
     padding-top: 60px;
-    padding-bottom: 60px;
+    padding-bottom: 20px;
     width: 100%;
-    background:linear-gradient(rgba(0, 0, 0, 0.295),rgba(0, 0, 0, 0.646)), url(./side-view-doctor-checking-documents.jpg);
+    background:linear-gradient(rgba(0, 0, 0, 0.8),rgba(0, 0, 0, 0.8)), url(./side-view-doctor-checking-documents.jpg);
     background-repeat: no-repeat;
     background-size: cover;
     min-height: 100vh;
@@ -249,11 +269,11 @@ footer, .footer{
 .about-info{
     justify-self: center;
     text-align:center;
-    font-size: 16px;
+    font-size: 18px;
     font-family: sans-serif;
     font-weight: 500;
     color: white;
-    /* padding: 30px; */
+    padding: 10px;
 }
 
 .start-button{
